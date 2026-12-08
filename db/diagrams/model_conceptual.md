@@ -1,4 +1,4 @@
-# Diagrama ER - Sistem Preluare Comenzi
+# Diagrama ER Chen - Sistem Preluare Comenzi
 ```mermaid
 flowchart TB
     CLIENT["CLIENT"]
