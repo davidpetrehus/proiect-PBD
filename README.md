@@ -2,12 +2,10 @@
 **Proiect Baze de Date**
 
 ## Scop
-Scopul acestui proiect este realizarea unei baze de date pentru gestionarea activităților unui magazin sau ale unui furnizor. 
-Baza de date va permite stocarea și organizarea informațiilor despre clienți, produse, comenzi și livrări într-un singur loc, astfel încât acestea să poată fi accesate rapid și ușor.
-Prin utilizarea acestei baze de date se dorește evidența clară a produselor disponibile, a clienților care plasează comenzi și a livrărilor efectuate. 
-De asemenea, sistemul va ajuta la urmărirea comenzilor de la momentul înregistrării până la livrarea acestora către client.
-Implementarea unei astfel de soluții contribuie la o organizare mai bună a informațiilor, la reducerea greșelilor care pot apărea în gestionarea manuală a datelor și la economisirea timpului necesar pentru căutarea și actualizarea informațiilor. În acest mod, activitățile zilnice ale magazinului pot fi desfășurate mai eficient și mai ușor de administrat.
-
+Acest proiect urmărește crearea unei baze de date și a unei aplicații pentru un magazin Cash & Carry, după modelul Metro. Sistemul ajută magazinul să preia, să pregătească și să livreze comenzi en-gros pentru firme, restaurante, hoteluri și magazine de cartier.
+Baza de date adună la un loc informațiile despre clienți, angajați, produse, categorii, comenzi, firme de curierat și livrări. Prin aplicație, angajații introduc comenzile primite, verifică pe loc stocul din depozit și urmăresc stadiul fiecărei comenzi.
+Firmele de curierat partenere asigură transportul mărfii. Angajații alocă fiecare comandă unui curier, trec datele de expediere în sistem și urmăresc livrarea până când produsele ajung la client.
+Această soluție ușurează munca zilnică din depozit, elimină greșelile din evidența manuală și aduce ordine în gestionarea comenzilor.
 ## Obiective
 1. **Realizarea unei baze de date bine structurate**\. Crearea unei baze de date care să permită stocarea și organizarea informațiilor despre clienți, produse, categorii, angajați, comenzi și livrări\.
 2. **Implementarea operațiilor CRUD**\. Dezvoltarea funcționalităților de adăugare, vizualizare, modificare și ștergere a înregistrărilor din baza de date\.
