@@ -2,10 +2,10 @@
 **Proiect Baze de Date**
 
 ## Scop
-Acest proiect urmărește crearea unei baze de date și a unei aplicații pentru un magazin Cash & Carry, după modelul Metro. Sistemul ajută magazinul să preia, să pregătească și să livreze comenzi en-gros pentru firme, restaurante, hoteluri și magazine de cartier.
-Baza de date adună la un loc informațiile despre clienți, angajați, produse, categorii, comenzi, firme de curierat și livrări. Prin aplicație, angajații introduc comenzile primite, verifică pe loc stocul din depozit și urmăresc stadiul fiecărei comenzi.
-Firmele de curierat partenere asigură transportul mărfii. Angajații alocă fiecare comandă unui curier, trec datele de expediere în sistem și urmăresc livrarea până când produsele ajung la client.
-Această soluție ușurează munca zilnică din depozit, elimină greșelile din evidența manuală și aduce ordine în gestionarea comenzilor.
+Acest proiect urmărește crearea unei baze de date și a unei aplicații software pentru un magazin de tip Cash & Carry, după modelul Metro. Sistemul ajută echipa din depozit să preia, să pregătească și să livreze comenzi en-gros pentru clienți comerciali, precum firme, restaurante, hoteluri și magazine de cartier, care au nevoie de aprovizionare constantă.
+Într-un magazin cu volum mare de marfă, evidența manuală pe hârtie sau în fișiere separate duce la blocaje. Angajații pierd timp căutând datele clienților, fac greșeli la verificarea stocurilor și riscă să trimită comenzi incomplete sau cu întârziere. O bază de date centralizată rezolvă aceste probleme, deoarece păstrează toate informațiile la zi într-un singur loc.
+Sistemul stochează și administrează datele despre clienți, angajați, categorii, produse, comenzi, firme de curierat și livrări. Prin aplicație, angajații introduc comenzile primite, verifică pe loc stocul din depozit și actualizează stadiul fiecărei comenzi pe măsură ce pregătesc marfa. Operatorii evită astfel comenzile pentru produse lipsă și scurtează timpul de pregătire.
+Firmele de curierat partenere asigură transportul mărfurilor. Angajații alocă fiecare comandă unui curier, trec în sistem datele de expediere și codul AWB, apoi urmăresc livrarea până când produsele ajung la client în aceeași zi. Această soluție ușurează munca zilnică din depozit, elimină greșelile din evidența manuală și aduce ordine în gestionarea comenzilor și a livrărilor.
 ## Obiective
 1. **Realizarea unei baze de date bine structurate**\. Crearea unei baze de date care să permită stocarea și organizarea informațiilor despre clienți, produse, categorii, angajați, comenzi și livrări\.
 2. **Implementarea operațiilor CRUD**\. Dezvoltarea funcționalităților de adăugare, vizualizare, modificare și ștergere a înregistrărilor din baza de date\.
