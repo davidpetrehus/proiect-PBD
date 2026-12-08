@@ -2,11 +2,13 @@
 
 ```mermaid
 erDiagram
+    direction LR
+
     CLIENT ||--o{ COMANDA : "plaseaza"
     ANGAJAT ||--o{ COMANDA : "preia"
-    CATEGORIE ||--o{ PRODUS : "contine"
     COMANDA ||--|{ DETALII_COMANDA : "contine"
     PRODUS ||--o{ DETALII_COMANDA : "apare in"
+    CATEGORIE ||--o{ PRODUS : "contine"
     COMANDA ||--o| LIVRARE : "are"
     CURIER ||--o{ LIVRARE : "efectueaza"
 
@@ -29,21 +31,6 @@ erDiagram
         VARCHAR Functie
     }
 
-    CATEGORIE {
-        INT ID_Categorie PK
-        VARCHAR Nume_Categorie
-        TEXT Descriere
-    }
-
-    PRODUS {
-        INT ID_Produs PK
-        VARCHAR Nume_Produs
-        TEXT Descriere
-        DECIMAL Pret_Unitar
-        INT Cantitate_Stoc
-        INT ID_Categorie FK
-    }
-
     COMANDA {
         INT ID_Comanda PK
         DATETIME Data_Plasare
@@ -60,10 +47,19 @@ erDiagram
         DECIMAL Pret_Unitar
     }
 
-    CURIER {
-        INT ID_Curier PK
-        VARCHAR Companie
-        VARCHAR Telefon_Contact
+    PRODUS {
+        INT ID_Produs PK
+        VARCHAR Nume_Produs
+        TEXT Descriere
+        DECIMAL Pret_Unitar
+        INT Cantitate_Stoc
+        INT ID_Categorie FK
+    }
+
+    CATEGORIE {
+        INT ID_Categorie PK
+        VARCHAR Nume_Categorie
+        TEXT Descriere
     }
 
     LIVRARE {
@@ -75,5 +71,10 @@ erDiagram
         VARCHAR Status_Livrare
         INT ID_Comanda FK,UK
         INT ID_Curier FK
+    }
+    CURIER {
+        INT ID_Curier PK
+        VARCHAR Companie
+        VARCHAR Telefon_Contact
     }
 ```
