@@ -19,8 +19,7 @@ Firmele de curierat partenere asigură transportul mărfurilor. Angajații aloc�
 9. **Urmărirea statusului comenzilor.** Angajații actualizează fiecare comandă pe măsură ce pregătesc marfa în depozit, de la înregistrare până la expediere, finalizare sau anulare.
 10. **Gestionarea firmelor de curierat și a livrărilor.** Operatorii alocă fiecare comandă pregătită unui curier partener. Sistemul salvează adresa de destinație, data expedierii, codul AWB și statusul livrării, apoi urmărește transportul până când marfa ajunge la client în aceeași zi.
 11. **Facilitarea căutării, filtrării și generării de rapoarte.** Baza de date permite identificarea rapidă a clienților, produselor, comenzilor și livrărilor după criterii specifice. Sistemul extrage rapid situații despre stocurile scăzute, cele mai vândute produse și activitatea curierilor.
-12. **Asigurarea integrității datelor.** Baza de date folosește chei primare, chei externe și reguli stricte de validare. Sistemul blochează stocurile negative, codurile AWB duplicate și comenzile fără client asociat.
-## Structura Proiectului
+12. **Păstrarea datelor corecte și fără greșeli.** Baza de date verifică automat informațiile înainte să le salveze și leagă tabelele între ele prin chei primare și externe. Astfel, sistemul oprește din start greșelile umane și nu permite stocuri pe minus, coduri AWB dublate sau comenzi fără un client asociat.## Structura Proiectului
 - `docs/`: Documentația proiectului
 - `db/`: Scripturi SQL și diagrame
 - `app/`: Aplicația practică conectată la BD
