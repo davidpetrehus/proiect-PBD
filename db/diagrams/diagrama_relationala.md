@@ -1,3 +1,5 @@
+# Diagrama ER - Sistem Preluare Comenzi
+
 ```mermaid
 erDiagram
     CLIENT ||--o{ COMANDA : "plaseaza"
