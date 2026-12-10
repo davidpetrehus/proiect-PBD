@@ -1,4 +1,4 @@
-# Aplicație pentru Preluarea și Prelucrarea Comenzilor
+# APLICAȚIE PENTRU GESTIONAREA COMENZILOR ÎNTR-UN MAGAZIN DE TIP CASH & CARRY (MODEL METRO) 
 **Proiect Baze de Date**
 
 ## 1. Scopul proiectului
