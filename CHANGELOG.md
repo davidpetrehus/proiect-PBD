@@ -21,7 +21,7 @@
 ### Modificat
 - Actualizarea documentului Word cu etapele din Săptămânile 1-4.
 
-## [v0.1-analiza] - AAAA-LL-ZZ
+## [v0.1-analiza]
 ### Adăugat
 - Inițializarea depozitului GitHub și a structurii de directoare.
 - Crearea fișierelor de bază (README.md, CHANGELOG.md, .gitignore).
